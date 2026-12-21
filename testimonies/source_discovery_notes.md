@@ -30,16 +30,16 @@ The topic or relevance field is only a triage cue derived from a linked title, s
 
 ## What is committed
 
-The file `source_discovery_register.tsv` records the exact name as listed, provisional discovery status, source-type hints, and up to two URL leads per name. These links are citations or access routes, not repository-hosted copies of the linked works.
+The file `source_register.tsv` records the exact name as listed, provisional discovery status, source-type hints, and up to two URL leads per name. These links are citations or access routes, not repository-hosted copies of the linked works.
 
-Current testimony and Atlas dispositions are recorded in the [Testimony Tracker](testimony_tracker.md). The `atlas_*` fields in this first-pass register preserve their original discovery-stage values.
+Current testimony and Atlas dispositions are recorded in the [Testimony Tracker](testimony_tracker.md). The first-pass discovery entries are preserved in the source register as `discovery_lead` records.
 
-**Collection holdings (17 November 2026):** Four Angelica Zambrano English published texts, including the explicitly partial fourth telling, are archived in [her witness folder](angelica-zambrano/readme.md). All sixteen historical corpus units now also have complete verbatim excerpts from the collector's supplied compilation, with [line spans and checksums](compilation_provenance.md); see the [source manifest](source_manifest.tsv) and [person collections](readme.md). External full-text, media, and publication leads remain separately linked.
+**Collection holdings (17 November 2026):** Four Angelica Zambrano English published texts, including the explicitly partial fourth telling, are archived in [her witness folder](angelica-zambrano/readme.md). All sixteen historical corpus units now also have complete verbatim excerpts from the collector's supplied compilation, with [line spans and checksums](compilation_provenance.md); see the [source register](source_register.tsv) and [person collections](readme.md). External full-text, media, and publication leads remain separately linked.
 
 ## POE review
 
-The [master POE register](../poe_register.tsv) records the author's decision on each reported experience. Discovery leads remain leads until the underlying experience is identified and reviewed. An acquired source, edition, or transcript does not become a separate POE merely because it is a separate artifact.
+The [master POE register](poe_register.tsv) records the author's decision on each reported experience. Discovery leads remain leads until the underlying experience is identified and reviewed. An acquired source, edition, or transcript does not become a separate POE merely because it is a separate artifact.
 
-The fields `atlas_aim_score`, `atlas_inclusion_decision`, and `atlas_author_approval_status` in the historical discovery register reflect an earlier screening process. They are retained as historical data and do not govern current VOE eligibility. The accepted VOEs and any subsequent source-grounded observations are keyed to the POE register.
+The original discovery rows had uniform unassessed aim scores and undetermined loci, with no assessment basis. All were not assessed for inclusion and had no requested approval, except PROS-032 and PROS-042, whose original screening values are retained in `historical_screening`. These are historical observations and do not govern current VOE eligibility. The accepted VOEs and any subsequent source-grounded observations are keyed to the POE register.
 
-The historical `text_republication_rights` column is not an intake, POE review, or analysis gate. Acquiring a testimony copy in the repository records a source; it does not make a formal publication determination.
+All original discovery rows had republication rights marked not assessed; this is not an intake, POE review, or analysis gate. Acquiring a testimony copy in the repository records a source; it does not make a formal publication determination.

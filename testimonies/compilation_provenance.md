@@ -30,4 +30,4 @@ The text files linked below preserve the original bytes of each indicated line r
 | `DAN-DA2` | 4248–4302 | [Text](daniel-ekechukwu/experience-01/retelling-02.en.compilation.txt) |
 | `PUR` | 4303–4474 | [Text](aaron-purser/experience-01/compilation-extract.en.txt) |
 
-[Machine-readable SHA-256 and byte counts](compilation_provenance.tsv) accompany each extract. `FER` is the combined two-journey source, while `FER-01` and `FER-02` repeat its constituent text for separate filing. `DAN-DA2` is a shorter telling; `ALB-summary` and `AZ-overview` are editorial material and are kept distinct from first-person texts.
+[Machine-readable SHA-256 and byte counts](source_register.tsv) accompany each extract. `FER` is the combined two-journey source, while `FER-01` and `FER-02` repeat its constituent text for separate filing. `DAN-DA2` is a shorter telling; `ALB-summary` and `AZ-overview` are editorial material and are kept distinct from first-person texts.
