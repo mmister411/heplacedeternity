@@ -1,8 +1,10 @@
-# Testimony Tracker
+# Historical Testimony Tracker
+
+Historical record of earlier collection and screening. The current Charter and two shared registers govern ongoing work.
 
 This tracker connects people, reported optasiological experiences, accounts, source artifacts, scenes, and the phenomena described within them. It also records decisions about material proposed for the *Atlas of Perdition*.
 
-The [matching-edition register](edition_match_register.md) identifies published wording close to the archived compilation. The [source discovery register](source_discovery_register.tsv) holds initial leads, including the collector's 59-name list. Person folders contain collected texts and other source material. A discovery ID (PROS-001, etc.) identifies a lead; it does not necessarily identify a distinct witness or experience.
+The [matching-edition register](edition_match_register.md) identifies published wording close to the archived compilation. The [source discovery register](source_register.tsv) holds initial leads, including the collector's 59-name list. Person folders contain collected texts and other source material. A discovery ID (PROS-001, etc.) identifies a lead; it does not necessarily identify a distinct witness or experience.
 
 ## Record model
 
@@ -111,12 +113,12 @@ Each experience folder records the witness, historical corpus anchor, full compi
 
 ## Collection and processing — current procedure
 
-Collection is open to prospective optasiological events (POEs), including reported dreams, visions, near-death experiences, resuscitations or resurrections, prophecies, and other encounters. Acquisition and preservation do not require POE approval. The author alone decides `valid` or `unusable` in the [master POE register](../poe_register.tsv); `pending` material may still be collected and assessed for source provenance and location.
+Collection is open to prospective optasiological events (POEs), including reported dreams, visions, near-death experiences, resuscitations or resurrections, prophecies, and other encounters. Acquisition and preservation do not require POE approval. The author alone decides `valid` or `unusable` in the [master POE register](poe_register.tsv); `pending` material may still be collected and assessed for source provenance and location.
 
 A `valid` author decision permits source-grounded scene analysis, phenomenon extraction, motif comparison, and synthesis for that VOE. The historical requirement for separate per-passage or per-operation processing authorization is superseded; it is not a second gate. Earlier analysis, approvals, and screening fields remain historical records. The root [agent charter](../AGENTS.md) states the current working method.
 
 ## POE review and subsequent extraction
 
-The root [POE register](../poe_register.tsv) identifies reported experiences and records the author's decisions: `pending`, `valid`, or `unusable`. The collection retains source copies and versions separately. Accepted VOEs may be examined for reported phenomena, speech, conditions, and relationships, retaining source anchors and distinctions among witnesses and accounts.
+The shared [POE register](poe_register.tsv) identifies reported experiences and records the author's decisions: `pending`, `valid`, or `unusable`. The collection retains source copies and versions separately. Accepted VOEs may be examined for reported phenomena, speech, conditions, and relationships, retaining source anchors and distinctions among witnesses and accounts.
 
 The discovery register and historical extraction identifiers remain available for provenance. Their legacy assessment and approval fields describe the earlier research procedure; they do not supersede POE status or require a second admission decision.

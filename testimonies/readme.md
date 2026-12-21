@@ -1,25 +1,29 @@
 # Testimony collection
 
-This is the shared testimony collection for the Atlas of Perdition and the Atlas of Eternal Life. It holds acquired accounts, recordings and transcriptions of reported visions, dreams, near-death experiences, and resurrections, along with source leads. A testimony involving several realms remains one collection of source versions, regardless of which Atlas later uses its observations.
+One shared collection supports He Placed Eternity's inquiry into spiritual existence. It holds acquired accounts, recordings and transcriptions of reported visions, dreams, near-death experiences, and resurrections, along with discovery leads. A testimony involving several realms remains one collection of source versions regardless of which Part uses its observations.
 
-## Person collections
+## Records
 
-The collection is organized by **person → distinct reported experience → textual or recorded account/version**. Multiple tellings or translations of one experience are source versions, not new experiences.
+- [POE register](poe_register.tsv): reported experiences or source works, location assessments, and the author's decisions. The historical corpus unit, experience folder and previous phenomena count are retained as historical crosswalks, not fresh evidence.
+- [Source register](source_register.tsv): source artifacts, discovery leads, acquisition provenance, checksums, compilation boundaries, edition comparisons, and assignments to POEs.
 
-A source document can be acquired before its reported experiences are separated. In that case, its `experience_id` remains blank in the source-copy register until the mapping is established.
+The collection is organized by **person → distinct reported experience → textual or recorded account/version**. Multiple tellings or translations of one experience are source versions, not new experiences. One source may describe multiple experiences; pipe-separated POE IDs represent those assignments. If an experience boundary is unresolved, leave the assignment blank.
 
-## Source discovery
+Source IDs are permanent. The register distinguishes `local_source_copy` (retrieved source), `full_or_partial_local_copy` (archived telling), `compilation_extract` (verbatim excerpt from the collector's compilation), `compilation_master` (original compilation), `external_source_link` (publication or other reference), and `discovery_lead` (unresolved discovery entry). Leads are not acquired testimony and do not establish POEs. Paths are relative to this collection.
 
-- [Local source-copy register](source_copy_register.tsv): Acquired source documents in their available formats, with URLs, byte counts, and checksums.
-- [Matching-edition source register](edition_match_register.md): Publication links corresponding to the collector's wording, with access and variant notes.
-- [Consolidated source manifest](source_manifest.tsv): Source artifacts, including verbatim extracts from the collector's working compilation, with provenance and copy paths.
-- [Compilation provenance and checksums](compilation_provenance.md): Exact extract boundaries, master-file hash, and per-file SHA-256 values.
-- [Experience and source-work register](experience_register.tsv): Historical experience and work-level entries; the root POE register governs current review.
-- [Source discovery register](source_discovery_register.tsv): The collector's original discovery list, including source leads still being checked.
-- [Discovery notes and intake boundaries](source_discovery_notes.md): Sources located, unresolved names, attribution rules, and testimony extent.
+Two byte-identical mirrors can share one file while retaining their separate source IDs, URLs, and acquisition metadata. Intake counts acquisition records, not independent witnesses or unique file contents.
 
-## Tracking
+The original discovery list's unassessed screening values are historical; exceptions are retained in `historical_screening`, not used for author acceptance. The archived research notes below supply the provenance context. The POE register is the only authority on eligibility.
 
-The [testimony tracker](testimony_tracker.md) preserves earlier collection and screening notes. The root [POE register](../poe_register.tsv) holds current author review decisions.
+## Supporting notes
 
-Run `python poe_registry.py intake` from the repository root to check each POE against acquired source copies and the original collector-supplied compilation, verifying their checksums. `incomplete_no_document` means no testimony document is on hand. `compilation_only` means the collector's testimony excerpt is archived but no separate source copy has been acquired. Document possession does not establish whether a telling is complete; [source notes](source_manifest.tsv) retain edition and scope information.
+- [Compilation provenance](compilation_provenance.md): original extract spans, master checksum, and editorial material.
+- [Edition matches](edition_match_register.md): historical publication comparisons and qualifications.
+- [Discovery notes](source_discovery_notes.md): unresolved names and attribution rules.
+- [Historical testimony tracker](testimony_tracker.md): earlier screening and research history, not operating procedure.
+
+## Verification
+
+Run `python poe_registry.py check` and `python poe_registry.py intake` from the repository root. Intake verifies local file sizes and checksums and compares verbatim compilation extracts against the original master. `incomplete_no_document` means no qualifying testimony document is on hand. `compilation_only` means the collector's excerpt is archived but no separately retrieved source copy is on hand. These states say nothing about the completeness or veracity of a telling.
+
+The [operating charter](../AGENTS.md) governs research and author decisions.

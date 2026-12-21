@@ -1,6 +1,6 @@
 # Shared research apparatus
 
-The apparatus examines what a witness reports experiencing. It works across Perdition, Paradise, and other reported settings. The author's decision in `../poe_register.tsv` determines whether a prospective optasiological event (POE) may enter analysis as a valid optasiological event (VOE). Testimony documents belong in the shared `../testimonies/` collection; documents and experiences are distinct units.
+The apparatus examines what a witness reports experiencing. It works across Perdition, Paradise, and other reported settings. The author's decision in `../testimonies/poe_register.tsv` determines whether a prospective optasiological event (POE) may enter analysis as a valid optasiological event (VOE). Testimony documents belong in the shared `../testimonies/` collection; documents and experiences are distinct units.
 
 ## Scene-based evidence
 
@@ -32,7 +32,7 @@ python apparatus/evidence.py observe --scene SCENE_ID --aspect "place" --mode in
 python apparatus/evidence.py relate --subject OBSERVATION_ID --predicate "resembles" --object OTHER_OBSERVATION_ID --basis "SPECIFIC_SHARED_AND_DISTINCT_FEATURES"
 ```
 
-`scene` and `observe` print new IDs for later use. `relate` defaults to an analytical inference; use `--assessment reported` only for a relation actually expressed within the same VOE. Source IDs come from `../testimonies/source_copy_register.tsv` or locally acquired entries in `../testimonies/source_manifest.tsv`; source-to-VOE assignment and the author's `valid` decision are enforced. Use `python poe_registry.py intake` at the repository root to audit source-copy checksums. A separate scene record need not be created for every document copy.
+`scene` and `observe` print new IDs for later use. `relate` defaults to an analytical inference; use `--assessment reported` only for a relation actually expressed within the same VOE. Source IDs come from local, experience-assigned entries in `../testimonies/source_register.tsv`; source-to-VOE assignment and the author's `valid` decision are enforced. Use `python poe_registry.py intake` at the repository root to audit source-copy checksums. A separate scene record need not be created for every document copy.
 
 The store is append-only through the CLI. Review entries and source passages before committing them. A future editorial correction should preserve the superseded claim's history rather than silently change what a witness was reported to say.
 
@@ -57,8 +57,8 @@ The working records below are retained from the earlier Perdition-focused extrac
 
 - `atlas_phenomena_seed.tsv`: curated, source-anchored observations with POE identifiers.
 - `atlas_motif_families.tsv`: curated cross-witness motif assignments and notes.
-- `Atlas_of_Perdition_Phenomena_Register.jsonl`: generated structured phenomena.
-- `Atlas_of_Perdition_Second_Order_Index.tsv`: generated subclass assignments.
+- `Atlas_of_Perdition_Phenomena_Register.jsonl`: generated structured phenomena (on demand, not tracked).
+- `Atlas_of_Perdition_Second_Order_Index.tsv`: generated subclass assignments (on demand, not tracked).
 - `atlas_second_order.py`: curated subclass codebook and assignments.
 
 The scene inventory, corpus survey, and evidence audits contain additional contextual findings. Retain them until their unique findings are incorporated and checked. Current POE decisions are held in the root `poe_register.tsv`.
@@ -73,7 +73,7 @@ python build_phenomena_register.py
 python atlas_second_order.py
 ```
 
-The lexical CSV is produced on demand. Readable Markdown views are also optional:
+The phenomena JSONL, second-order TSV, and lexical CSV are produced on demand. Generate the phenomena JSONL before running the second-order script. Readable Markdown views are also optional:
 
 ```sh
 python build_phenomena_register.py --views

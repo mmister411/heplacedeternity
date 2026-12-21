@@ -21,10 +21,9 @@ import re
 
 
 ROOT = Path(__file__).resolve().parent
-REGISTER = ROOT / "poe_register.tsv"
-SOURCE_COPY_REGISTER = ROOT / "testimonies" / "source_copy_register.tsv"
-TESTIMONY_ROOT = SOURCE_COPY_REGISTER.parent
-SOURCE_MANIFEST = TESTIMONY_ROOT / "source_manifest.tsv"
+TESTIMONY_ROOT = ROOT / "testimonies"
+REGISTER = TESTIMONY_ROOT / "poe_register.tsv"
+SOURCE_REGISTER = TESTIMONY_ROOT / "source_register.tsv"
 STATUSES = {"pending", "valid", "unusable"}
 FEATURES = (
     "heaven", "hell", "lake_of_fire", "celestial_city", "new_jerusalem",
@@ -36,6 +35,7 @@ ID_PATTERN = re.compile(r"POE-([0-9]{6})$")
 FIELDS = [
     "poe_id", "legacy_id", "witness", "title", "summary", "record_kind",
     *FEATURES, "location_basis", "decision_status", "decision_date", "decision_note",
+    "historical_corpus_unit", "experience_record", "historical_phenomena_count",
 ]
 
 
@@ -100,52 +100,58 @@ def audit_intake(rows):
     compilations = {r["poe_id"]: [] for r in rows}
     unassigned = []
     errors = []
-    with SOURCE_COPY_REGISTER.open(newline="", encoding="utf-8") as f:
+    with SOURCE_REGISTER.open(newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f, delimiter="\t")
-        required = {"artifact_id", "experience_id", "repository_copy", "bytes", "sha256"}
+        required = {"artifact_id", "experience_id", "repository_copy", "bytes", "sha256",
+                    "collection_state", "compilation_start_line", "compilation_end_line"}
         if not required.issubset(reader.fieldnames or []):
-            raise ValueError("Source-copy register lacks required columns")
-        seen_artifacts = set()
-        for source in reader:
-            artifact = source["artifact_id"]
-            if artifact in seen_artifacts:
-                errors.append(f"Duplicate source artifact: {artifact}")
-            seen_artifacts.add(artifact)
-            if not verified_copy(artifact, source["repository_copy"], source["sha256"], errors, source["bytes"]):
-                continue
-            if not source["experience_id"].strip():
+            raise ValueError("Source register lacks required columns")
+        sources = list(reader)
+    seen_artifacts = set()
+    master = next((source for source in sources if source["collection_state"] == "compilation_master"), None)
+    master_lines = None
+    if master and verified_copy(master["artifact_id"], master["repository_copy"], master["sha256"], errors, master["bytes"]):
+        master_lines = (TESTIMONY_ROOT / master["repository_copy"]).read_bytes().splitlines(keepends=True)
+    for source in sources:
+        artifact = source["artifact_id"]
+        state = source["collection_state"]
+        if not artifact or artifact in seen_artifacts:
+            errors.append(f"Missing or duplicate source artifact: {artifact}")
+        seen_artifacts.add(artifact)
+        relative = source["repository_copy"]
+        assigned = source["experience_id"].split("|") if source["experience_id"] else []
+        for experience_id in assigned:
+            if experience_id not in by_id:
+                errors.append(f"Unmatched source experience: {artifact} / {experience_id}")
+        if state in {"external_source_link", "discovery_lead"}:
+            if relative:
+                errors.append(f"Discovery lead unexpectedly has a local path: {artifact}")
+            continue
+        if state not in {"local_source_copy", "compilation_extract", "compilation_master", "full_or_partial_local_copy"}:
+            errors.append(f"Unknown collection state: {artifact} / {state}")
+            continue
+        if not verified_copy(artifact, relative, source["sha256"], errors, source["bytes"]):
+            continue
+        if state == "local_source_copy":
+            if not assigned:
                 unassigned.append(artifact)
+            for experience_id in assigned:
+                if experience_id in by_id:
+                    copies[by_id[experience_id]].append(artifact)
+        elif state == "compilation_extract":
+            try:
+                start, end = int(source["compilation_start_line"]), int(source["compilation_end_line"])
+                if master_lines is None or not 1 <= start <= end <= len(master_lines):
+                    raise ValueError
+                if b"".join(master_lines[start-1:end]) != (TESTIMONY_ROOT / relative).read_bytes():
+                    raise ValueError
+            except ValueError:
+                errors.append(f"Invalid compilation extract boundaries: {artifact}")
                 continue
-            for experience_id in source["experience_id"].split("|"):
-                poe_id = by_id.get(experience_id)
-                if poe_id is None:
-                    errors.append(f"Unmatched source experience: {artifact} / {experience_id}")
-                else:
-                    copies[poe_id].append(artifact)
-
-    # The collector's original intake compilation is a testimony document too.
-    # Its distinct excerpts are indexed in the source manifest, not the copy register.
-    with SOURCE_MANIFEST.open(newline="", encoding="utf-8") as f:
-        reader = csv.DictReader(f, delimiter="\t")
-        required = {"artifact_id", "experience_or_work_id", "repository_copy", "collection_state", "source_note"}
-        if not required.issubset(reader.fieldnames or []):
-            raise ValueError("Source manifest lacks required columns")
-        for source in reader:
-            if source["collection_state"] != "compilation_extract":
-                continue
-            artifact = source["artifact_id"]
-            match = re.search(r"sha256=([0-9a-f]{64})", source["source_note"])
-            if not match:
-                errors.append(f"Missing compilation checksum: {artifact}")
-                continue
-            if not verified_copy(artifact, source["repository_copy"], match.group(1), errors):
-                continue
-            if "editorial-" in Path(source["repository_copy"]).name:
-                continue
-            for experience_id in source["experience_or_work_id"].split("|"):
-                poe_id = by_id.get(experience_id)
-                if poe_id:
-                    compilations[poe_id].append(artifact)
+            if "editorial-" not in Path(relative).name:
+                for experience_id in assigned:
+                    if experience_id in by_id:
+                        compilations[by_id[experience_id]].append(artifact)
 
     print("poe_id\tintake_evidence\tsource_copies\tcompilation_units\twitness")
     for row in rows:

@@ -1,8 +1,8 @@
 # Matching editions in the collected compilation
 
-The collector's compilation is preserved in [`_intake/Experiences_1.txt`](_intake/Experiences_1.txt). Its extract boundaries and checksums appear in [compilation provenance](compilation_provenance.tsv). These links identify the online editions whose headings, opening text, and selected distinctive passages correspond to that compilation. The register does not assert a complete word-for-word collation.
+The collector's compilation is preserved in [`_intake/Experiences_1.txt`](_intake/Experiences_1.txt). Its extract boundaries and checksums appear in [compilation provenance](source_register.tsv). These links identify the online editions whose headings, opening text, and selected distinctive passages correspond to that compilation. The register does not assert a complete word-for-word collation.
 
-The [tabular edition register](edition_match_register.tsv) records original links, available parallels, passage-level evidence, and access results. A source marked **indexed** was located through current search results but a direct retrieval request failed. The compilation itself remains the local text reference.
+The [tabular edition register](source_register.tsv) records original links, available parallels, passage-level evidence, and access results. A source marked **indexed** was located through current search results but a direct retrieval request failed. The compilation itself remains the local text reference.
 
 | Corpus unit | Matching edition | Access | Original attribution retained |
 |---|---|---|---|

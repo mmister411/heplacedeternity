@@ -25,18 +25,16 @@ class EvidenceTests(unittest.TestCase):
         source_root.mkdir()
         (source_root / "first.txt").write_text("A distinct reported scene", encoding="utf-8")
         (source_root / "second.txt").write_text("Another reported scene", encoding="utf-8")
-        write_tsv(self.root / "poe_register.tsv",
+        write_tsv(source_root / "poe_register.tsv",
                   ["poe_id", "legacy_id", "decision_status"],
                   [{"poe_id": "POE-000001", "legacy_id": "OLD-1", "decision_status": "valid"},
                    {"poe_id": "POE-000002", "legacy_id": "OLD-2", "decision_status": "valid"},
                    {"poe_id": "POE-000003", "legacy_id": "OLD-3", "decision_status": "pending"}])
-        write_tsv(source_root / "source_copy_register.tsv",
-                  ["artifact_id", "experience_id", "repository_copy"],
-                  [{"artifact_id": "COPY-A", "experience_id": "OLD-1", "repository_copy": "first.txt"},
-                   {"artifact_id": "COPY-B", "experience_id": "OLD-2", "repository_copy": "second.txt"},
-                   {"artifact_id": "COPY-C", "experience_id": "OLD-3", "repository_copy": "second.txt"}])
-        write_tsv(source_root / "source_manifest.tsv",
-                  ["artifact_id", "experience_or_work_id", "repository_copy"], [])
+        write_tsv(source_root / "source_register.tsv",
+                  ["artifact_id", "experience_id", "repository_copy", "collection_state"],
+                  [{"artifact_id": "COPY-A", "experience_id": "OLD-1", "repository_copy": "first.txt", "collection_state": "local_source_copy"},
+                   {"artifact_id": "COPY-B", "experience_id": "OLD-2", "repository_copy": "second.txt", "collection_state": "local_source_copy"},
+                   {"artifact_id": "COPY-C", "experience_id": "OLD-3", "repository_copy": "second.txt", "collection_state": "local_source_copy"}])
         self.scene_a = {"type": "scene", "id": evidence.new_id("scene"),
                         "poe_id": "POE-000001", "source_id": "COPY-A", "anchor": "paragraph 2",
                         "description": "A witness enters a cell"}
@@ -93,6 +91,29 @@ class EvidenceTests(unittest.TestCase):
         orphan = dict(self.obs_a, scene_id=evidence.new_id("scene"))
         with self.assertRaisesRegex(ValueError, "requires a scene"):
             evidence.validate([self.scene_a, orphan], self.root)
+
+    def test_discovery_lead_never_supplies_scene_evidence(self):
+        path = self.root / "testimonies" / "source_register.tsv"
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write("LEAD-1\tOLD-1\tfirst.txt\tdiscovery_lead\n")
+        scene = dict(self.scene_a, source_id="LEAD-1")
+        with self.assertRaisesRegex(ValueError, "not an acquired copy"):
+            evidence.validate([scene], self.root)
+
+    def test_shared_source_may_support_multiple_assigned_poes(self):
+        path = self.root / "testimonies" / "source_register.tsv"
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write("COPY-SHARED\tPOE-000001|POE-000002\tfirst.txt\tlocal_source_copy\n")
+        a = dict(self.scene_a, source_id="COPY-SHARED")
+        b = dict(self.scene_b, source_id="COPY-SHARED")
+        evidence.validate([a, b], self.root)
+
+    def test_duplicate_source_id_is_rejected(self):
+        path = self.root / "testimonies" / "source_register.tsv"
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write("COPY-A\tOLD-1\tfirst.txt\tlocal_source_copy\n")
+        with self.assertRaisesRegex(ValueError, "Duplicate source artifact ID"):
+            evidence.validate([self.scene_a], self.root)
 
 
 if __name__ == "__main__":

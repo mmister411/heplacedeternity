@@ -29,7 +29,7 @@ def rows(path):
 
 
 def poe_index(root):
-    records = rows(root / "poe_register.tsv")
+    records = rows(root / "testimonies" / "poe_register.tsv")
     return {record["poe_id"]: record for record in records}
 
 
@@ -38,31 +38,24 @@ def source_index(root, poes):
     aliases = {poe_id: poe_id for poe_id in poes}
     aliases.update({r["legacy_id"]: p for p, r in poes.items() if r["legacy_id"]})
     found = {}
-    paths = {}
-    inputs = (
-        (root / "testimonies" / "source_copy_register.tsv", "experience_id"),
-        (root / "testimonies" / "source_manifest.tsv", "experience_or_work_id"),
-    )
-    for path, assignment_field in inputs:
-        for record in rows(path):
-            artifact = record["artifact_id"]
-            relative = record["repository_copy"].strip()
-            if not relative:
-                continue  # Discovered links are not acquired testimony documents.
-            candidate = Path(relative)
-            if candidate.is_absolute() or ".." in candidate.parts:
-                continue
-            local = (root / "testimonies" / candidate).resolve()
-            if not local.is_relative_to((root / "testimonies").resolve()) or not local.is_file():
-                continue
-            owners = {aliases[alias] for alias in record[assignment_field].split("|") if alias in aliases}
-            if artifact in found:
-                # The manifest also indexes source copies already in the copy register.
-                if paths[artifact] != local or found[artifact] != owners:
-                    raise ValueError(f"Conflicting source artifact ID: {artifact}")
-                continue
-            paths[artifact] = local
-            found[artifact] = owners
+    seen = set()
+    for record in rows(root / "testimonies" / "source_register.tsv"):
+        artifact = record["artifact_id"]
+        if artifact in seen:
+            raise ValueError(f"Duplicate source artifact ID: {artifact}")
+        seen.add(artifact)
+        if record["collection_state"] not in {"local_source_copy", "compilation_extract", "full_or_partial_local_copy"}:
+            continue
+        relative = record["repository_copy"].strip()
+        if not relative:
+            continue
+        candidate = Path(relative)
+        if candidate.is_absolute() or ".." in candidate.parts:
+            continue
+        local = (root / "testimonies" / candidate).resolve()
+        if not local.is_relative_to((root / "testimonies").resolve()) or not local.is_file():
+            continue
+        found[artifact] = {aliases[alias] for alias in record["experience_id"].split("|") if alias in aliases}
     return found
 
 
