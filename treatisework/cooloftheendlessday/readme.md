@@ -1,6 +1,8 @@
 # Cool of the Endless Day
 
-*A Treatise on the Nature and Fullness of the Existence unto Which We Are Saved*
+*Where the lion rests with the lamb, the trees clap for joy, and the sons of liberty come and go freely.*
+
+**A Treatise on the Nature and Fullness of the Existence unto Which We Are Saved**
 
 ## Prospectus
 

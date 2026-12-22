@@ -4,7 +4,7 @@
 
 ## Prospectus
 
-The Optasial Atlas: Perdition examines what a modern-day, God-enabled Daniel, Job, or Lazarus might have seen concerning the mechanics, margins, and menace of unfavorable spiritual existence.
+The Optasial Atlas: Perdition examines what a modern-day, God-enabled Daniel, Job, or Lazarus might have seen concerning the conditions and particulars of unfavorable spiritual existence.
 
 Its object is the reconstruction of what accepted optasiological testimonies report: habitations, populations, environments, boundaries, captivity, sensations, judgment, and operations of torment, including intermediate conditions and reported transitions. Scripture governs the assessment of these particulars; testimony contributes reports, and analysis preserves the distinction between what a witness reports and what reasoning establishes.
 

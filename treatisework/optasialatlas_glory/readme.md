@@ -4,7 +4,7 @@
 
 ## Prospectus
 
-The Optasial Atlas: Glory examines what a modern-day, God-enabled Isaiah, Patmos, or Lazarus might have seen regarding the mechanics, margins, and majesty of the blessed side of stepping into eternity.
+The Optasial Atlas: Glory examines what a modern-day, God-enabled Isaiah, Patmos, or Lazarus might have seen regarding the blessed side of stepping into eternity.
 
 Its object is the reconstruction of what accepted optasiological testimonies report: favorable habitations, inhabitants, environments, provisions, activities, sensations, relationships, and transitions. Scripture governs the assessment of these particulars; testimony contributes reports, and analysis preserves the distinction between what a witness reports and what reasoning establishes.
 
