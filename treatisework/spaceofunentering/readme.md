@@ -42,8 +42,6 @@ The Space also encompasses conditions established through God's righteous admini
 
 The relationship between the creature's earthly or spiritual history and the constitution of its appointed habitation is itself a major subject of investigation. What significance do a creature's choices retain beyond the circumstances in which those choices were exercised? How does Scripture relate culpability to judgment, judgment to condition, and condition to habitation?
 
-These inquiries concern the mechanics, margins, and menace of UnEntering.
-
 ## The Fullness of Time
 
 The Space of UnEntering extends across the unfolding of terminal trajectories toward their conclusion. The living creature, the departed soul, the spiritual creature reserved unto judgment, and the creature consigned to its final habitation occupy profoundly different circumstances.

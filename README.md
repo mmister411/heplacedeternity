@@ -1,26 +1,83 @@
 # He Placed Eternity
 
+> He hath made everything beautiful in its time: also he hath set eternity in their heart, yet so that man cannot find out the work that God hath done from the beginning even to the end.
+>
+> — Ecclesiastes 3:11, ASV
+
 ## Motif
 
-**Logline:** A theological work on the saving operations of God, the mechanics and margins of salvation, the realities of perdition and eternal life, and the significance of our present existence before the Lord.
+**Logline:** A theological exploration of the saving operations of God through Christ, the nature and conditions of creaturely existence in the fullness of time, and the significance of living before the Lord in light of eternity.
 
-**Central Inquiry:** How does the work of salvation work? How far does mercy reach? What are we saved from and saved unto, and how should we live before the Lord in light of eternity?
+**Central Inquiry:** How does the Lord save, what becomes of the creatures whom He has made, and what is the significance of our existence before Him?
 
-**Description:** He Placed Eternity examines salvation's mechanics, margins, menace, and majesty under the authority of Scripture. It investigates the saving operations of God through Christ, considers difficult cases and the boundaries of salvation, and examines what Scripture discloses of perdition and eternal life. The Space of UnEntering and Cool of the Endless Day develop theological accounts of unfavorable and favorable creaturely existence in the fullness of time. The complementary Optasial Atlases study reports of accepted optasiological experiences, preserving the distinction between what Scripture establishes, what witnesses report, and what reasoning soundly entails. Dreadful Beauty considers the significance of ordinary existence and the exercise of watchfulness before the Lord.
+## Prospectus
 
-## Major Treatises, Parts or Undertakings
+*He Placed Eternity* examines the works of God concerning the salvation of His creatures, the realities of their existence in time and eternity, and the significance of their lives before Him.
 
-### Theological treatises
+God has made everything beautiful in its time and placed eternity in the heart of man. The abundance of created magnificence, the extraordinary capacities bestowed upon creatures, the saving operations of God through Christ, and the inheritance prepared for those whom He knows furnish a considerable field of theological inquiry.
 
-- **[SOTERIOS](treatisework/soterios_salvation/readme.md) — The Mechanics, Margins, and Majesty of Salvation:** Salvation as coordinated, dynamic, asynchronous, atemporal divine operation through Christ, its mechanics and boundaries, and the examination of difficult cases through Scripture and sound inference.
-- **[The Space of UnEntering](treatisework/spaceofunentering/readme.md):** The nature of creatures who cannot enter into the glory of God and the constitution of their habitations in the fullness of time.
-- **[Cool of the Endless Day](treatisework/cooloftheendlessday/readme.md):** The nature and fullness of the existence unto which believers are saved: the renewed creation, habitations of glory, eternal inheritance, and the abundance and operations of life within them.
-- **[Dreadful Beauty](treatisework/dreadfulbeauty/readme.md):** Observational metaphysical devotion, theological parable, and exhortation to holy living before the Lord, from the smallest ordinary thing to the most dreadful divine mystery.
+Scripture also discloses the dreadful significance of what creatures can become through the exercise of their bestowed capacities. It speaks of judgment, exclusion, perdition, the deliverance of creation from corruption, and the making of all things new.
 
-### Optasial investigations
+The Motif undertakes an examination of these realities according to what Scripture establishes and what sound reasoning can recover from its disclosures. The limitations of human apprehension themselves belong to an honest account of the works of God.
 
-- **[The Optasial Atlas: Perdition](treatisework/optasialatlas_perdition/readme.md):** Source-grounded reconstruction and examination of the reported particulars of unfavorable spiritual existence.
-- **[The Optasial Atlas: Glory](treatisework/optasialatlas_glory/readme.md):** Source-grounded reconstruction and examination of the reported particulars of favorable spiritual existence.
+Eternity also bears upon the ordinary circumstances of earthly existence. The beauties of creation, the formation of loves, the exercise of agency, and the opportunities afforded within time possess significance for the person in whose heart eternity has been placed.
+
+## Major Treatises
+
+### [SOTERIOS](treatisework/soterios_salvation/readme.md)
+
+*The Mechanics, Margins, and Majesty of Salvation*
+
+An examination of salvation as coordinated, dynamic, asynchronous, atemporal divine operation through Christ.
+
+SOTERIOS investigates the constituent operations of salvation, their relationships, the reach of divine mercy, and their application under the profoundly different circumstances of creaturely existence.
+
+### [The Space of UnEntering](treatisework/spaceofunentering/readme.md)
+
+*The Nature of the UnEntering and the Constitution of Their Habitations in the Fullness of Time*
+
+An examination of the creatures who cannot enter into the glory of God and the conditions of existence appointed to them.
+
+The treatise concerns their ontological incompatibility with participation in God's glory, the unfolding of their terminal trajectories, and the constitution of their respective habitations. Its reference point is the fullness of time.
+
+### [Cool of the Endless Day](treatisework/cooloftheendlessday/readme.md)
+
+*Where the lion rests with the lamb, the trees clap for joy, and the sons of liberty come and go freely.*
+
+An examination of the eternal inheritance prepared by God, the constitution of the renewed creation, the habitations of glory, and the abundance of life within them.
+
+The treatise investigates the flourishing of creation beyond corruption and the activities, relationships, inheritances, responsibilities, and opportunities afforded within glory.
+
+### [Dreadful Beauty](treatisework/dreadfulbeauty/readme.md)
+
+A collection of observational metaphysical devotion, theological parable, and exhortation to holy living.
+
+Dreadful Beauty examines the significance of ordinary existence before the Lord. It invites the reader to consider the lilies, notice the ant, become rich toward God, and live poor in spirit before Him.
+
+Its concern is the cultivation of wonderment, reverence, and watchfulness within the present existence of the person in whose heart eternity has been placed.
+
+## The Optasial Atlases
+
+Two complementary investigations into the particulars of spiritual existence reported in accepted optasiological testimonies.
+
+- **[The Optasial Atlas: Perdition](treatisework/optasialatlas_perdition/readme.md)** — Reported unfavorable spiritual existence, its habitations, inhabitants, conditions, and operations.
+- **[The Optasial Atlas: Glory](treatisework/optasialatlas_glory/readme.md)** — Reported favorable spiritual existence, its habitations, inhabitants, abundance, activities, and relationships.
+
+The Atlases share a testimony collection and research apparatus. Their investigations preserve the distinction between what Scripture establishes, what witnesses report, and what reasoning soundly entails.
+
+The theological treatises retain their independence from the findings of the Atlases.
+
+## The Unity of the Motif
+
+*He Placed Eternity* concerns the existence of creatures before their Creator across time and eternity.
+
+SOTERIOS examines the saving work of God. The Space of UnEntering examines the nature and appointed existence of creatures who cannot enter into glory. Cool of the Endless Day examines the fullness of the inheritance God has prepared. Dreadful Beauty concerns the significance of living before Him.
+
+Together, these undertakings explore the works of the Lord concerning creatures in whose hearts He has placed eternity.
+
+## Composition
+
+Four independently operable theological treatises and two complementary optasial investigations. Each retains its governing inquiry, methodological integrity, and scale of development within the Motif.
 
 ## Potential P.A.T.T.E.R.N.s
 
@@ -32,8 +89,6 @@
 - The heavens declare the glory
 - Consider the lilies
 - Deep calls unto deep
-
-**Composition:** Six sibling undertakings of one Motif: four theological treatises and two complementary Optasial Atlases. The Space of UnEntering and Cool of the Endless Day develop their accounts from Scripture and sound reasoning independently of the findings of the Atlases. The Atlases draw from a single testimony collection and location-neutral research apparatus. Chapters develop according to the requirements of their constituent material.
 
 ## Shared research
 
