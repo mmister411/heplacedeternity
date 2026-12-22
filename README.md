@@ -6,14 +6,21 @@
 
 **Central Inquiry:** How does the work of salvation work? How far does mercy reach? What are we saved from and saved unto, and how should we live before the Lord in light of eternity?
 
-**Description:** He Placed Eternity examines salvation's mechanics, margins, menace, and majesty under the authority of Scripture. It investigates the saving operations of God through Christ, considers difficult cases and the boundaries of salvation, and examines what Scripture discloses of perdition and eternal life. The Atlases also study reports of accepted optasiological experiences, preserving the distinction between what Scripture establishes, what witnesses report, and what reasoning soundly entails. Dreadful Beauty considers the significance of ordinary existence and the exercise of watchfulness before the Lord.
+**Description:** He Placed Eternity examines salvation's mechanics, margins, menace, and majesty under the authority of Scripture. It investigates the saving operations of God through Christ, considers difficult cases and the boundaries of salvation, and examines what Scripture discloses of perdition and eternal life. The Space of UnEntering and Cool of the Endless Day develop theological accounts of unfavorable and favorable creaturely existence in the fullness of time. The complementary Optasial Atlases study reports of accepted optasiological experiences, preserving the distinction between what Scripture establishes, what witnesses report, and what reasoning soundly entails. Dreadful Beauty considers the significance of ordinary existence and the exercise of watchfulness before the Lord.
 
 ## Major Treatises, Parts or Undertakings
 
+### Theological treatises
+
 - **[SOTERIOS](treatisework/soterios_salvation/readme.md) — The Mechanics, Margins, and Majesty of Salvation:** Salvation as coordinated, dynamic, asynchronous, atemporal divine operation through Christ, its mechanics and boundaries, and the examination of difficult cases through Scripture and sound inference.
-- **[Atlas of Perdition](treatisework/atlasofperdition/readme.md):** The mechanics, margins, and menace of being cast into perdition, examined through Scripture and careful source-grounded study of reported spiritual existence.
-- **[Atlas of Eternal Life](treatisework/atlasofeternallife/readme.md):** The mechanics, margins, and majesty of the blessed side of stepping into eternity, examined through Scripture and careful source-grounded study of reported spiritual existence.
+- **[The Space of UnEntering](treatisework/spaceofunentering/readme.md):** The nature of creatures who cannot enter into the glory of God and the constitution of their habitations in the fullness of time.
+- **[Cool of the Endless Day](treatisework/cooloftheendlessday/readme.md):** The nature and fullness of the existence unto which believers are saved: the renewed creation, habitations of glory, eternal inheritance, and the abundance and operations of life within them.
 - **[Dreadful Beauty](treatisework/dreadfulbeauty/readme.md):** Observational metaphysical devotion, theological parable, and exhortation to holy living before the Lord, from the smallest ordinary thing to the most dreadful divine mystery.
+
+### Optasial investigations
+
+- **[The Optasial Atlas: Perdition](treatisework/optasialatlas_perdition/readme.md):** Source-grounded reconstruction and examination of the reported particulars of unfavorable spiritual existence.
+- **[The Optasial Atlas: Glory](treatisework/optasialatlas_glory/readme.md):** Source-grounded reconstruction and examination of the reported particulars of favorable spiritual existence.
 
 ## Potential P.A.T.T.E.R.N.s
 
@@ -26,7 +33,7 @@
 - Consider the lilies
 - Deep calls unto deep
 
-**Composition:** Four prospective Parts of one work. The Atlases retain their distinct investigative concerns and draw from a single testimony collection and research apparatus. Chapters develop according to the requirements of their constituent material.
+**Composition:** Six sibling undertakings of one Motif: four theological treatises and two complementary Optasial Atlases. The Space of UnEntering and Cool of the Endless Day develop their accounts from Scripture and sound reasoning independently of the findings of the Atlases. The Atlases draw from a single testimony collection and location-neutral research apparatus. Chapters develop according to the requirements of their constituent material.
 
 ## Shared research
 

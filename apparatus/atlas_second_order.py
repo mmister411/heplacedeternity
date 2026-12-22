@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a source-preserving second-order index for Atlas of Perdition.
+"""Build a source-preserving second-order index for The Optasial Atlas: Perdition.
 
 All assignments below are curated against the 426 Phenomena Register records.
 No existing record ID, primary category, evidence mode, or source line is changed.
@@ -328,7 +328,7 @@ def write_architecture(source, classes, assigned, cross):
     labels = {"O": "observation", "F": "felt/sensory", "H": "heard", "K": "privileged knowledge", "S": "attributed speech", "I": "interpretation"}
 
     lines = [
-        "# Atlas of Perdition: Taxonomic Architecture",
+        "# The Optasial Atlas: Perdition: Taxonomic Architecture",
         "",
         "**Second-order working edition:** 16 November 2026",
         f"**Coverage:** {len(source)} existing phenomena; {len(DIVISIONS)} conserved primary divisions; {len(CLASSES)} defined subclasses; {len(cross)} explicit cross-dimensional records.",

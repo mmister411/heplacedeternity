@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical, full-file lexical reconnaissance for Atlas of Perdition.
+"""Mechanical, full-file lexical reconnaissance for The Optasial Atlas: Perdition.
 
 This index locates candidates. It does not itself establish that a word denotes
 an observed infernal feature: quotation, exposition, and editorial material can

@@ -1,6 +1,6 @@
 # Testimony Source Discovery — First Pass
 
-**Project:** Atlas of Perdition  
+**Historical project:** Atlas of Perdition (now The Optasial Atlas: Perdition)\
 **Date:** 16 November 2026  
 **Scope:** The 59-entry names list supplied by the collector, beginning with Earthquake Kelley and ending with Yong Thang.
 
