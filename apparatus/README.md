@@ -1,6 +1,6 @@
 # Shared research apparatus
 
-The apparatus examines what a witness reports experiencing. It works across Perdition, Paradise, and other reported settings. The author's decision in `../testimonies/poe_register.tsv` determines whether a prospective optasiological event (POE) may enter analysis as a valid optasiological event (VOE). Testimony documents belong in the shared `../testimonies/` collection; documents and experiences are distinct units.
+The apparatus supports [The Optasial Atlas: Perdition](../treatisework/optasialatlas_perdition/readme.md) and [The Optasial Atlas: Glory](../treatisework/optasialatlas_glory/readme.md). It examines what a witness reports experiencing. It works across Perdition, Paradise, and other reported settings. The author's decision in `../testimonies/poe_register.tsv` determines whether a prospective optasiological event (POE) may enter analysis as a valid optasiological event (VOE). Testimony documents belong in the shared `../testimonies/` collection; documents and experiences are distinct units.
 
 ## Scene-based evidence
 
@@ -51,7 +51,7 @@ This command revalidates the original compilation anchors and projects their wit
 
 ## Earlier Perdition research
 
-The working records below are retained from the earlier Perdition-focused extraction. Their observations and categories keep that scope; they are not a generic taxonomy of Eternal Life. They have **not** been auto-migrated into scene records because the older extraction does not establish source-grounded scene boundaries.
+The working records below are retained from the earlier Perdition-focused extraction, originally undertaken as Atlas of Perdition. Historical report titles and generated filenames preserve that provenance; they do not denote a separate current treatise. Their observations and categories keep that scope; they are not a generic taxonomy of favorable spiritual existence. They have **not** been auto-migrated into scene records because the older extraction does not establish source-grounded scene boundaries.
 
 ## Working data
 
@@ -61,7 +61,7 @@ The working records below are retained from the earlier Perdition-focused extrac
 - `Atlas_of_Perdition_Second_Order_Index.tsv`: generated subclass assignments (on demand, not tracked).
 - `atlas_second_order.py`: curated subclass codebook and assignments.
 
-The scene inventory, corpus survey, and evidence audits contain additional contextual findings. Retain them until their unique findings are incorporated and checked. Current POE decisions are held in the root `poe_register.tsv`.
+The scene inventory, corpus survey, and evidence audits contain additional contextual findings. Retain them until their unique findings are incorporated and checked. Current POE decisions are held in `../testimonies/poe_register.tsv`.
 
 ## Regeneration
 

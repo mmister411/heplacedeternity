@@ -1,6 +1,6 @@
 # Testimony collection
 
-One shared collection supports He Placed Eternity's inquiry into spiritual existence. It holds acquired accounts, recordings and transcriptions of reported visions, dreams, near-death experiences, and resurrections, along with discovery leads. A testimony involving several realms remains one collection of source versions regardless of which Part uses its observations.
+One shared collection supports [The Optasial Atlas: Perdition](../treatisework/optasialatlas_perdition/readme.md) and [The Optasial Atlas: Glory](../treatisework/optasialatlas_glory/readme.md) within He Placed Eternity. It holds acquired accounts, recordings and transcriptions of reported visions, dreams, near-death experiences, and resurrections, along with discovery leads. A testimony involving several realms remains one collection of source versions regardless of which Atlas uses its observations.
 
 ## Records
 

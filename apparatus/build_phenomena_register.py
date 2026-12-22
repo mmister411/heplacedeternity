@@ -153,7 +153,7 @@ def write_outputs(items, motifs, views=False):
         per_taxon[item["category"]] += 1
 
     out = [
-        "# Atlas of Perdition: Phenomena Register",
+        "# The Optasial Atlas: Perdition: Phenomena Register",
         "",
         "**Working edition:** 16 November 2026",
         f"**Curated entries:** {len(items)} across {len(per_source)} testimony units.",
@@ -199,7 +199,7 @@ def write_outputs(items, motifs, views=False):
     REPORT.write_text("\n".join(out), encoding="utf-8")
 
     cross = [
-        "# Atlas of Perdition: Cross-Witness Concordance",
+        "# The Optasial Atlas: Perdition: Cross-Witness Concordance",
         "",
         f"**Working edition:** 16 November 2026. **{len(motifs)} motif families** linked to {len(items)} source-anchored entries in 16 testimony units from 13 named witnesses.",
         "",

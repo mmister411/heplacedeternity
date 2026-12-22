@@ -2,7 +2,7 @@
 
 Historical record of earlier collection and screening. The current Charter and two shared registers govern ongoing work.
 
-This tracker connects people, reported optasiological experiences, accounts, source artifacts, scenes, and the phenomena described within them. It also records decisions about material proposed for the *Atlas of Perdition*.
+This tracker connects people, reported optasiological experiences, accounts, source artifacts, scenes, and the phenomena described within them. It also records decisions about material proposed for the former *Atlas of Perdition* (now [The Optasial Atlas: Perdition](../treatisework/optasialatlas_perdition/readme.md)).
 
 The [matching-edition register](edition_match_register.md) identifies published wording close to the archived compilation. The [source discovery register](source_register.tsv) holds initial leads, including the collector's 59-name list. Person folders contain collected texts and other source material. A discovery ID (PROS-001, etc.) identifies a lead; it does not necessarily identify a distinct witness or experience.
 
