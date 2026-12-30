@@ -1,4 +1,4 @@
-Eternity? Bah! Humbug.
+Starting from Eternity
 ======================
 
 But what is all of it? For those who do not yet believe, much will seem alien and disproportionately difficult. For those who begin to believe, much, possibly more will seem difficult. For those who have believed for a stretch of time, the difficulty accumulates context.
